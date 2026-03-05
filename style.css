@@ -1,0 +1,26 @@
+div {
+    width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+}
+
+
+/* .nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+} */
+ 
+
+/* .nav-list1,
+.nav-list2,
+.nav-list3 {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  margin: 0 0 0 20px;
+} */

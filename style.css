@@ -1,0 +1,50 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 1100px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo {
+    align-items: left;
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5px;
+}
+
+#break {
+    background-color: grey;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;
+}
+
+#column {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.button {
+    background-color: #BC7058;
+    color: whitesmoke;
+    margin-left: auto;
+}
